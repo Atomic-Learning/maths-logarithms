@@ -1,0 +1,24 @@
+The logarithm of a number is the power to which a base must be raised to produce that number. For example, the logarithm of 1000 to base 10 is 3, because 10 raised to the power of 3 is 1000 (10^3 = 1000).
+
+When denoting logarithms, we typically use the notation $\log_a(x)$, where a is the base and x is the number. For example, $\log_{10}(1000) = 3$.
+
+# Common Bases
+
+A logarithm can be taken with any base, but some are more common that others:
+
+## Base 10 (Common Logarithm)
+The common logarithm uses base 10 and is often written simply as $\log(x)$ without specifying the base. For example, $\log(1000) = 3$. This is intuitive because it quickly tells us the size of number in terms of the number of digits used.
+
+## Natural Logarithm (Base $e$)
+
+The natural logarithm uses base $e$, where $e$ is approximately equal to 2.71828. It is denoted as $\ln(x)$. For example, $\ln(1000) \approx 6.907$ because $e$ raised to the power of 6.907 is approximately 1000 ($e^{6.907} \approx 1000$).
+
+# Domain of Logarithmic Functions
+
+It is not physically meaningful to take the logarithm of a negative number or zero. Therefore, the domain of logarithmic functions is restricted to positive real numbers. In other words, $\log_a(x)$ is only defined for $x > 0$ and $a > 0$, with $a \neq 1$.
+
+# Sample Plot
+
+The figure below shows the logarithmic function with base 10.
+
+![Logarithmic function plot](resources/log-plot.png)
