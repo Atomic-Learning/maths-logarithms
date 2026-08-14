@@ -2,6 +2,10 @@ The logarithm of a number is the power to which a base must be raised to produce
 
 When denoting logarithms, we typically use the notation $\log_a(x)$, where a is the base and x is the number. For example, $\log_{10}(1000) = 3$.
 
+# Logarithms as Inverses of Exponentials
+
+A logarithm is the inverse operation of exponentiation: $\log_a(x) = y$ if and only if $a^y = x$. In other words, asking "what is $\log_a(x)$?" is the same as asking "to what power must $a$ be raised to get $x$?".
+
 # Common Bases
 
 A logarithm can be taken with any base, but some are more common that others:
@@ -15,7 +19,7 @@ The natural logarithm uses base $e$, where $e$ is approximately equal to 2.71828
 
 # Domain of Logarithmic Functions
 
-It is not physically meaningful to take the logarithm of a negative number or zero. Therefore, the domain of logarithmic functions is restricted to positive real numbers. In other words, $\log_a(x)$ is only defined for $x > 0$ and $a > 0$, with $a \neq 1$.
+The logarithm of a negative number or zero is not defined. Therefore, the domain of logarithmic functions is restricted to positive real numbers. In other words, $\log_a(x)$ is only defined for $x > 0$ and $a > 0$, with $a \neq 1$.
 
 # Sample Plot
 
@@ -27,6 +31,6 @@ The figure below shows the logarithmic function with base 10.
 
 The logarithm of 1 is always 0, regardless of the base. This is because any number raised to the power of 0 is 1. For example, $\log_{10}(1) = 0$ and $\ln(1) = 0$.
 
-As the input value increases, the logarithm also increases, but at a decreasing rate. This means that while the logarithm grows without bound as the input grows, it does so more slowly (for input values greater than 1).
+As the input increases, so does the logarithm. However, as the input value increases, the rate at which the logarithm increases slows down.
 
 As x gets very small (approaching 0 from the positive side), the logarithm approaches negative infinity. This is because as the input value gets closer to zero, the power needed to reach that value becomes more negative.
