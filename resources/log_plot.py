@@ -45,7 +45,7 @@ ax.set_yticklabels([str(t) for t in y_ticks], fontsize=11)
 
 # Set limits
 ax.set_xlim(-2, 100)
-ax.set_ylim(-2.2, 2.2)
+ax.set_ylim(-2, 2.2)
 
 plt.tight_layout()
 plt.savefig('resources/log-plot.png', dpi=150, bbox_inches='tight', facecolor='white')
