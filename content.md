@@ -1,4 +1,4 @@
-The logarithm of a number is the power to which a base must be raised to produce that number. For example, the logarithm of 1000 to base 10 is 3, because 10 raised to the power of 3 is 1000 (10^3 = 1000).
+The logarithm of a number is the power to which a base must be raised to produce that number. For example, the logarithm of 1000 to base 10 is 3, because 10 raised to the power of 3 is 1000 ($10^3 = 1000$).
 
 When denoting logarithms, we typically use the notation $\log_a(x)$, where a is the base and x is the number. For example, $\log_{10}(1000) = 3$.
 
