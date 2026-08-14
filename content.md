@@ -22,3 +22,11 @@ It is not physically meaningful to take the logarithm of a negative number or ze
 The figure below shows the logarithmic function with base 10.
 
 ![Logarithmic function plot](resources/log-plot.png)
+
+# Important Behaviours
+
+The logarithm of 1 is always 0, regardless of the base. This is because any number raised to the power of 0 is 1. For example, $\log_{10}(1) = 0$ and $\ln(1) = 0$.
+
+As the input value increases, the logarithm also increases, but at a decreasing rate. This means that while the logarithm grows without bound as the input grows, it does so more slowly (for input values greater than 1).
+
+As x gets very small (approaching 0 from the positive side), the logarithm approaches negative infinity. This is because as the input value gets closer to zero, the power needed to reach that value becomes more negative.
