@@ -15,7 +15,7 @@ The common logarithm uses base 10 and is often written simply as $\log(x)$ witho
 
 ## Natural Logarithm
 
-The natural logarithm uses base $e$, where $e$ is approximately equal to 2.71828. It is denoted as $\ln(x)$. For example, $\ln(1000) \approx 6.907$ because $e$ raised to the power of 6.907 is approximately 1000 ($e^{6.907} \approx 1000$).
+The natural logarithm uses base $e$. It is denoted as $\ln(x)$. For example, $\ln(1000) \approx 6.907$ because $e$ raised to the power of 6.907 is approximately 1000 ($e^{6.907} \approx 1000$).
 
 # Domain of Logarithmic Functions
 
